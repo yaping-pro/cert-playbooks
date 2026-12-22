@@ -1,0 +1,9 @@
+{
+  "space": "cert-earn2",
+  "slug": "claude-code-in-action",
+  "workDir": "./work",
+  "outDir": "./certificates",
+  "outNum": "57",
+  "outName": "Claude_Code_in_Action",
+  "questions": 8
+}

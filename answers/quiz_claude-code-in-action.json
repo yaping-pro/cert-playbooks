@@ -1,0 +1,90 @@
+[
+ {
+  "q": "1",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "Make a skill, keep SKILL.md lean, and push depth into reference.md and scripts Claude runs when needed",
+   "Add it as an org-level managed policy",
+   "Put every step and the full reference inline in SKILL.md so nothing is missed",
+   "Paste the whole procedure into CLAUDE.md so it always loads"
+  ]
+ },
+ {
+  "q": "2",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "In the local CLAUDE.md so it is scoped to you",
+   "In a skill's reference.md file",
+   "In a pre-tool use hook that stops the push",
+   "In the project CLAUDE.md as an \"IMPORTANT\" rule"
+  ]
+ },
+ {
+  "q": "3",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "Use loop to re-run the prompt on a fixed interval",
+   "Run the task in plan mode and read the plan",
+   "Use /compact with instructions so the summary keeps what matters",
+   "Use /goal to set a completion condition so Claude keeps working until a fast evaluator confirms it"
+  ]
+ },
+ {
+  "q": "4",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "A headless -p run you trigger manually",
+   "A scheduled task that runs on Anthropic infrastructure on a cron trigger",
+   "A bypass-permissions session left running overnight",
+   "The Agent SDK embedded in your own application"
+  ]
+ },
+ {
+  "q": "5",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "Start from the diff itself and git diff, and confirm tests actually passed rather than were claimed",
+   "Re-run the same prompt and compare summaries",
+   "Switch the run to bypass permissions and run it again",
+   "Read Claude's summary of the run and trust the passing claim"
+  ]
+ },
+ {
+  "q": "6",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "The classifier blocks it because broken code is dangerous; nothing more needed",
+   "Plan mode would have caught it; switch to that mode",
+   "The classifier waves it through because broken is not dangerous; pair auto mode with a stop hook that runs your tests",
+   "Bypass permissions would have caught it; switch to that mode"
+  ]
+ },
+ {
+  "q": "7",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "A headless -p run triggered by a webhook you maintain",
+   "The /code-review --fix command run locally on each PR",
+   "The Claude Code GitHub action with a custom workflow",
+   "Managed code review through the Claude GitHub app"
+  ]
+ },
+ {
+  "q": "8",
+  "total": "8",
+  "stem": "",
+  "opts": [
+   "Inspect every hook, agent, and MCP server it adds, because a plugin runs code with your privileges and its hooks fire on every matching call",
+   "Install it if it passed automated review, since reviewed means trusted",
+   "Install it; plugins cannot change how Claude Code behaves by default",
+   "Rely on namespacing, since a plugin cannot ship a settings.json"
+  ]
+ }
+]

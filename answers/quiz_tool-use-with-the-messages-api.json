@@ -1,0 +1,146 @@
+[
+ {
+  "q": "1",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant that books tables for a restaurant's guests. Claude has one tool, book_table, whose schema defines party_size as an integer. In roughly one call in ten, Claude sends party_size as the string \"4\" in place of the number 4, so your booking code rejects it. What change enforces book_table's schema, so the input Claude writes matches it?",
+  "opts": [
+   "Add a line to the system prompt saying party_size has to be a whole number.",
+   "Give book_table input_examples in which every party_size is a number.",
+   "Answer each rejected call with is_error: true in its tool_result.",
+   "Set strict: true on book_table and additionalProperties: false in its schema."
+  ]
+ },
+ {
+  "q": "2",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant that books flights for travelers. Claude's one tool, search_flights, takes an origin, a destination, and a departure_date. You run an eval of 40 test requests, and Claude picks search_flights every time. The only failures are 6 calls that write departure_date in words, like November 6, where your code needs 2026-11-06. What should you try first?",
+  "opts": [
+   "Change only the departure_date parameter, adding the date format it must follow, then run the eval again.",
+   "Rewrite the name, the description, the examples, and the schema of search_flights at once, then run the eval again.",
+   "Leave search_flights as it is and switch to a stronger model, then run the eval again.",
+   "Change only the search_flights description, where it says when to use the tool, then run the eval again."
+  ]
+ },
+ {
+  "q": "3",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant for a retailer's 60 shops. Claude has list_shops and get_shop_sales, which reports one shop's monthly sales and target. Claude calls get_shop_sales 60 times in one response and correctly names the 5 shops that missed last month's target. input_tokens reads about 900 on the first request and about 52,000 on the one carrying the results. Which change cuts the 52,000 most?",
+  "opts": [
+   "Clear older tool results out of the conversation, letting each request stay small as the whole conversation grows.",
+   "Add the tool search tool, letting Claude search for get_shop_sales and list_shops before it calls them.",
+   "Turn on prompt caching, letting the API reuse the tool definitions for list_shops and get_shop_sales each time.",
+   "Use programmatic tool calling, letting Claude write a script for the get_shop_sales calls and see only what that script prints."
+  ]
+ },
+ {
+  "q": "4",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building a chat app that streams Claude's responses to your users. Claude's tool save_report receives an entire report as input, so the input takes several seconds to arrive, with nothing new on screen. During that wait, you want a status line that names the tool Claude picked. Which event should prompt your code to fill in that line?",
+  "opts": [
+   "The event that carries the first piece of save_report's input.",
+   "The event that starts the content block for save_report.",
+   "The final event of the stream, after the whole response has arrived.",
+   "The event that closes the content block for save_report."
+  ]
+ },
+ {
+  "q": "5",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building a support assistant for an online shop. Claude's one tool, issue_refund, has a hand-typed input schema, and your backend validates its calls with a Zod schema. Last week the order number format changed in the Zod schema alone, but Claude still writes order numbers in the old format, which the backend rejects. How do you keep both schemas the same from now on?",
+  "opts": [
+   "Set strict: true on issue_refund, so the backend stops rejecting calls in the old format.",
+   "Send Claude an error result for every rejected call, so it switches to the new format.",
+   "Generate the input schema for issue_refund from the Zod schema, so any later change appears in both.",
+   "Adopt a team rule of updating the tool's input schema by hand after each Zod change, so the two match."
+  ]
+ },
+ {
+  "q": "6",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant that includes the same 40 tool definitions in every request. The input_tokens figure you print after each request reads about 31,000. Then you enable prompt caching on those definitions, and the printed figure falls to about 2,000. How big is each request now, compared with before, and where did the missing tokens go?",
+  "opts": [
+   "Smaller than before, with the tool definitions now held outside the context window.",
+   "The same size as before, with the cached tokens shown in the response's two cache counts.",
+   "Smaller than before, with Claude now loading only the tool definitions each request needs.",
+   "The same size as before, with the cached tokens left unreported, so you have to estimate them."
+  ]
+ },
+ {
+  "q": "7",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building a chat assistant for a clinic's front desk. Claude has two tools: find_appointments gets a patient's upcoming visits from the scheduling system, and find_prescriptions gets their current prescriptions from the pharmacy system. Each description is one line about what its tool returns. In testing, Claude often calls find_appointments when patients ask about a prescription. What should you change first?",
+  "opts": [
+   "Rewrite each description to say when to call its tool and when to call the other.",
+   "Turn on strict: true for both tools, find_appointments as well as find_prescriptions.",
+   "Give both tools new names that begin with the system each one draws on.",
+   "Merge the two tools into a single tool, with one description and a parameter for record type."
+  ]
+ },
+ {
+  "q": "8",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building a chat assistant that books repairs for a heating company. Your loop sent each request with create and ran the tool calls in the response. Now it sends each request through the SDK's streaming helper, so users see progress. Where should your loop now get the tool calls and their inputs?",
+  "opts": [
+   "The finished response the helper returns once the stream ends, which is the same kind of object create returned.",
+   "A second request sent with create once the helper's stream ends, which returns the same tool calls again.",
+   "The first event the helper hands over for each tool call, which already holds the tool's whole input.",
+   "The messages list your loop passed to the helper, which it fills in with Claude's tool calls as they arrive."
+  ]
+ },
+ {
+  "q": "9",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant that takes sign-ups for a workshop. Claude's tool, add_attendee, checks how many seats are left, then adds the person if there's room. Claude sends one response with three add_attendee calls, and two seats are left. How should your loop run them and return the results?",
+  "opts": [
+   "One after another, then all three results together in a single user message.",
+   "One after another, then each result sent in a separate user message.",
+   "All at the same time, then each result sent in a separate user message.",
+   "All at the same time, then all three results together in a single user message."
+  ]
+ },
+ {
+  "q": "10",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building a shopping assistant for a store that sells to customers abroad. You've written three tools for Claude: one looks up an item's price, one finds its shipping cost, and one gets the exchange rate. In one response, Claude calls all three, and only the exchange rate call times out. What should your loop send back to Claude?",
+  "opts": [
+   "The three results, with the exchange rate result alone holding the error and is_error: true.",
+   "The three results, with is_error: true set on the price and shipping results too.",
+   "The three results, with an empty result standing in for the failed exchange rate call.",
+   "The price and shipping results right away, and the exchange rate result once a retry works."
+  ]
+ },
+ {
+  "q": "11",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant that does market research. When Claude calls one of your own tools, your loop runs its handler and returns a tool_result. Now you add the web search and code execution tools to your tools list, so Claude can look up today's prices and average them. What does your loop need to do when Claude calls web search or code execution?",
+  "opts": [
+   "Send back a tool_result marked is_error: true whenever one of their calls fails.",
+   "Run each of their calls through a handler you write, and send back a tool_result.",
+   "Run the code execution calls in your own container, and leave the searches to Anthropic's side.",
+   "Run nothing and send back no tool_result for them, then read their results in Claude's response."
+  ]
+ },
+ {
+  "q": "12",
+  "total": "12",
+  "kind": "radio",
+  "stem": "You're building an assistant for an insurer whose claims program is old, with no API and only a window of buttons. You've put that program on a sandboxed desktop inside a container and given Claude the computer use tool. Claude then replies with a tool call to click the program's Export button. Who performs that click?",
+  "opts": [
+   "Claude clicks Export on the sandboxed desktop directly, over its own connection.",
+   "Your code clicks Export on the sandboxed desktop and returns the result to Claude.",
+   "The API clicks Export on the sandboxed desktop and puts the result straight into Claude's response.",
+   "Your code approves the click, and the API then carries it out on the sandboxed desktop."
+  ]
+ }
+]

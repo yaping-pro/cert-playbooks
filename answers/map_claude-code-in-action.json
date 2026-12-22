@@ -1,0 +1,65 @@
+[
+ {
+  "k": [
+   "package",
+   "multi-step",
+   "skill"
+  ],
+  "a": "Make a skill, keep SKILL.md lean, and push depth into reference.md and scripts Claude runs when needed"
+ },
+ {
+  "k": [
+   "never push",
+   "main",
+   "protected"
+  ],
+  "a": "In a pre-tool use hook that stops the push"
+ },
+ {
+  "k": [
+   "inline comments",
+   "approve",
+   "block"
+  ],
+  "a": "Managed code review through the Claude GitHub app"
+ },
+ {
+  "k": [
+   "auto mode",
+   "broken authentication",
+   "classifier"
+  ],
+  "a": "The classifier waves it through because broken is not dangerous; pair auto mode with a stop hook that runs your tests"
+ },
+ {
+  "k": [
+   "dependency audit",
+   "9am",
+   "cron"
+  ],
+  "a": "A scheduled task that runs on Anthropic infrastructure on a cron trigger"
+ },
+ {
+  "k": [
+   "community plugin",
+   "before enabling"
+  ],
+  "a": "Inspect every hook, agent, and MCP server it adds, because a plugin runs code with your privileges and its hooks fire on every matching call"
+ },
+ {
+  "k": [
+   "describe done",
+   "type checker",
+   "goal"
+  ],
+  "a": "Use /goal to set a completion condition so Claude keeps working until a fast evaluator confirms it"
+ },
+ {
+  "k": [
+   "unattended",
+   "CI",
+   "diff"
+  ],
+  "a": "Start from the diff itself and git diff, and confirm tests actually passed rather than were claimed"
+ }
+]

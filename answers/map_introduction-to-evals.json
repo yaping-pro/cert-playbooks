@@ -1,0 +1,77 @@
+[
+ {
+  "k": [
+   "recorded calls",
+   "token"
+  ],
+  "a": "The usage block in each response from the newer model's run"
+ },
+ {
+  "k": [
+   "support tickets by urgency"
+  ],
+  "a": "The middle model, because it costs less per completed task than the other model that passes"
+ },
+ {
+  "k": [
+   "tags news articles"
+  ],
+  "a": "Only the nightly eval, since its results can come back hours later"
+ },
+ {
+  "k": [
+   "product reviews",
+   "five fixed names"
+  ],
+  "a": "Code checks the category by exact match, and an LLM judge grades the reason"
+ },
+ {
+  "k": [
+   "HR handbook"
+  ],
+  "a": "Add a third verdict, unknown, for when the page can't settle the answer"
+ },
+ {
+  "k": [
+   "bank payments"
+  ],
+  "a": "Run the same cases with your latest prompt on the next larger model"
+ },
+ {
+  "k": [
+   "phone carrier"
+  ],
+  "a": "Each night, have an LLM judge grade some of that day's real chats"
+ },
+ {
+  "k": [
+   "supplier contracts"
+  ],
+  "a": "Say in the prompt what to return for a missing date, then rerun the cases"
+ },
+ {
+  "k": [
+   "tenant's message"
+  ],
+  "a": "Grade some summaries yourself and see where you and the judge disagree"
+ },
+ {
+  "k": [
+   "furniture shop",
+   "customer emails"
+  ],
+  "a": "About one in ten, because that is their share of the emails the shop receives"
+ },
+ {
+  "k": [
+   "meal-planning app"
+  ],
+  "a": "Write the expected answer for each one and add all six to the suite"
+ },
+ {
+  "k": [
+   "hotel chain"
+  ],
+  "a": "Make the eval a required check for the main branch"
+ }
+]

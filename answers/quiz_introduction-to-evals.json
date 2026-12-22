@@ -1,0 +1,146 @@
+[
+ {
+  "q": "1",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt summarizes a sales team's recorded calls. Your app sends each call's transcript to Claude as one Messages API request. You ran the same cases on an older model and a newer one. You've added up the tokens from the older run. Now you want to know what the newer run cost. Where do the newer run's token counts come from?",
+  "opts": [
+   "The older run's token counts, reused as they are for the same cases",
+   "The usage block in each response from the newer model's run",
+   "The older run's token counts, with 30 percent added for the newer model",
+   "An estimate worked out from the length in characters of each prompt and answer"
+  ]
+ },
+ {
+  "q": "2",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt sorts a software company's support tickets by urgency. You set an accuracy floor first, then ran three models on the same cases. The middle and largest models clear the floor, and the smallest misses it. Cost per completed task is lowest on the smallest and rises with size. Which model do you ship?",
+  "opts": [
+   "The largest model, because it scored the highest accuracy of the three on your cases",
+   "The middle model, because it costs less per completed task than the other model that passes",
+   "The smallest model, because you can lower the accuracy floor to the score it reached on your cases",
+   "The smallest model, because cost per completed task already counts the answers it gets wrong"
+  ]
+ },
+ {
+  "q": "3",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt tags news articles by topic for a media company. A 12-case eval runs on every pull request, and its author waits for the result. A 600-case eval runs every night. Which of the two evals, if any, do you send through the Batch API?",
+  "opts": [
+   "Only the nightly eval, since its results can come back hours later",
+   "Only the pull request eval, since a small batch comes back fast",
+   "Both evals, since the Batch API halves the price either way",
+   "Neither eval, since your scores should come from the same path production uses"
+  ]
+ },
+ {
+  "q": "4",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt reads product reviews for an online store. For each review it returns two fields. One is a category picked from five fixed names. The other is a one-sentence reason. You rerun your eval after every prompt change, often several times a day. How do you grade the two fields on every run?",
+  "opts": [
+   "An LLM judge grades the category, and code checks the reason by exact match",
+   "An LLM judge grades both fields, the category and the reason, on every run",
+   "Code checks both fields, the category and the reason, by exact match on every run",
+   "Code checks the category by exact match, and an LLM judge grades the reason"
+  ]
+ },
+ {
+  "q": "5",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt answers staff questions from a company's HR handbook. An LLM judge reads the handbook page and the answer, then returns correct or incorrect. Some pages are too vague to show whether an answer is right. On those pages, the judge's verdict changes between runs. What do you change in the judge?",
+  "opts": [
+   "Run the judge three times on each answer and keep its most common verdict",
+   "Swap the judge for the model that wrote the answers in the first place",
+   "Tell the judge to mark the answer incorrect whenever the page is vague",
+   "Add a third verdict, unknown, for when the page can't settle the answer"
+  ]
+ },
+ {
+  "q": "6",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt matches bank payments to open invoices for a bookkeeping firm. The smallest model scores below your floor. You read the failures and changed the prompt three times. The first change raised the score, and the next two didn't move it. A higher effort level didn't move it either. It's still below the floor. What do you do next?",
+  "opts": [
+   "Run the same cases with your latest prompt on the next larger model",
+   "Rerun the same prompt a few more times and keep the best score",
+   "Keep rewriting the prompt until the smallest model clears the floor",
+   "Add more cases to the set and rerun them on the smallest model"
+  ]
+ },
+ {
+  "q": "7",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt routes a phone carrier's support chats to the right team. Nobody has touched the prompt or the model in months. The eval passes on every pull request. Since the carrier launched a new plan, staff say more chats land with the wrong team. What do you add to catch a drop like this?",
+  "opts": [
+   "Each night, have an LLM judge grade some of that day's real chats",
+   "Raise the passing score on the eval that runs on every pull request",
+   "Each night, rerun the full suite of your existing cases against the prompt",
+   "Move every chat to a larger model and keep the same prompt"
+  ]
+ },
+ {
+  "q": "8",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt pulls the renewal date out of supplier contracts for a purchasing team. It tells the model to return the renewal date. On the smallest model, it scores below your floor. Nearly every failure is a contract with no renewal date, where the model gave a date anyway. What do you try first?",
+  "opts": [
+   "Switch to a larger model for the prompt, then rerun the cases",
+   "Say in the prompt what to return for a missing date, then rerun the cases",
+   "Add a second request that checks each date the model returns, then rerun the cases",
+   "Take every contract with no renewal date out of your cases, then rerun the rest"
+  ]
+ },
+ {
+  "q": "9",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt writes a one-line summary of each tenant's message for a property manager. You wrote an LLM judge with a rubric to grade those summaries. On a first run, every verdict came with an explanation that read well. What do you do before you rely on the judge's scores?",
+  "opts": [
+   "Have a second LLM judge grade the same summaries and compare the two",
+   "Read the explanations closely, and trust the scores if they hold up",
+   "Grade some summaries yourself and see where you and the judge disagree",
+   "Run the judge twice on the same summaries and check that the verdicts match"
+  ]
+ },
+ {
+  "q": "10",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt pulls order details from a furniture shop's customer emails. You're building a small set of cases from real emails. You want the score to show how the prompt does on real mail. About one email in ten is a long forwarded chain, which is harder to read. How many cases should be forwarded chains?",
+  "opts": [
+   "About one in ten, because that is their share of the emails the shop receives",
+   "None, because a person should check each forwarded chain by hand, away from the scored cases",
+   "About half, because the hard emails are the ones that teach you the most",
+   "None for now, because the ordinary emails should pass before you add harder ones"
+  ]
+ },
+ {
+  "q": "11",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt pulls the ingredient list out of recipes that users submit to a meal-planning app. Last week it gave real users six wrong answers, and you've read them. All six recipes are written as one long paragraph. Your full suite has no cases like that. What do you do with the six recipes?",
+  "opts": [
+   "Write the expected answer for each one and add all six to the suite",
+   "Swap them in for six older cases so the suite stays the same size",
+   "Paste all six into the prompt as examples and leave the suite as it is",
+   "Add all six to the suite, with whatever the model returns on a rerun as the expected answer"
+  ]
+ },
+ {
+  "q": "12",
+  "total": "12",
+  "kind": "radio",
+  "stem": "Your prompt drafts replies to customer reviews for a hotel chain. Your CI runs a small eval on every pull request and fails the check when the score is low. Last week a teammate merged a prompt edit while that check was failing. Bad replies went out. What do you change to stop that?",
+  "opts": [
+   "Make the eval a required check for the main branch",
+   "Run the full suite on every pull request instead of the small eval",
+   "Require a teammate's approval on every pull request that edits a prompt",
+   "Raise the score the eval must reach before its check passes"
+  ]
+ }
+]

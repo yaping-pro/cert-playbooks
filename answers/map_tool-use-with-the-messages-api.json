@@ -1,0 +1,80 @@
+[
+ {
+  "k": [
+   "party_size",
+   "book_table"
+  ],
+  "a": "Set strict: true on book_table and additionalProperties: false in its schema."
+ },
+ {
+  "k": [
+   "search_flights",
+   "departure_date"
+  ],
+  "a": "Change only the departure_date parameter, adding the date format it must follow, then run the eval again."
+ },
+ {
+  "k": [
+   "get_shop_sales",
+   "list_shops"
+  ],
+  "a": "Use programmatic tool calling, letting Claude write a script for the get_shop_sales calls and see only what that script prints."
+ },
+ {
+  "k": [
+   "save_report",
+   "status line"
+  ],
+  "a": "The event that starts the content block for save_report."
+ },
+ {
+  "k": [
+   "Zod"
+  ],
+  "a": "Generate the input schema for issue_refund from the Zod schema, so any later change appears in both."
+ },
+ {
+  "k": [
+   "40 tool definitions"
+  ],
+  "a": "The same size as before, with the cached tokens shown in the response's two cache counts."
+ },
+ {
+  "k": [
+   "find_appointments",
+   "find_prescriptions"
+  ],
+  "a": "Rewrite each description to say when to call its tool and when to call the other."
+ },
+ {
+  "k": [
+   "heating company"
+  ],
+  "a": "The finished response the helper returns once the stream ends, which is the same kind of object create returned."
+ },
+ {
+  "k": [
+   "add_attendee"
+  ],
+  "a": "One after another, then all three results together in a single user message."
+ },
+ {
+  "k": [
+   "exchange rate"
+  ],
+  "a": "The three results, with the exchange rate result alone holding the error and is_error: true."
+ },
+ {
+  "k": [
+   "web search and code execution"
+  ],
+  "a": "Run nothing and send back no tool_result for them, then read their results in Claude's response."
+ },
+ {
+  "k": [
+   "computer use",
+   "claims program"
+  ],
+  "a": "Your code clicks Export on the sandboxed desktop and returns the result to Claude."
+ }
+]
