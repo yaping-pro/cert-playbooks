@@ -1,0 +1,55 @@
+[
+ {
+  "k": [
+   "builder",
+   "weakest"
+  ],
+  "a": "Empathy, Judgment, and Shipping"
+ },
+ {
+  "k": [
+   "code works",
+   "no one wants to use"
+  ],
+  "a": "Experience Quality"
+ },
+ {
+  "k": [
+   "acceptance tests",
+   "before writing any code"
+  ],
+  "a": "To give both you and AI a shared definition of “done” from the start"
+ },
+ {
+  "k": [
+   "correct order",
+   "description chain"
+  ],
+  "a": "User voice → product requirement → technical spec → AI instruction"
+ },
+ {
+  "k": [
+   "four competencies",
+   "4d framework"
+  ],
+  "a": "Delegation, Description, Discernment, Diligence"
+ },
+ {
+  "k": [
+   "before shipping something ai helped build"
+  ],
+  "a": "Understanding what the code does and being accountable for the outcome"
+ },
+ {
+  "k": [
+   "what does ai fluency mean"
+  ],
+  "a": "The ability to use AI in ways that are efficient, effective, ethical, and safe"
+ },
+ {
+  "k": [
+   "safe to delegate to ai"
+  ],
+  "a": "Generating a first draft of implementation code"
+ }
+]

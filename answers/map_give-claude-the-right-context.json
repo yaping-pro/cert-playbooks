@@ -1,0 +1,98 @@
+[
+ {
+  "k": [
+   "compaction",
+   "researches",
+   "suppliers"
+  ],
+  "a": "An assistant message with the compaction block"
+ },
+ {
+  "k": [
+   "possible",
+   "training",
+   "longest"
+  ],
+  "a": "Below the context window, to leave room for Claude's answer"
+ },
+ {
+  "k": [
+   "invoices",
+   "reading",
+   "overdue"
+  ],
+  "a": "Programmatic tool calling"
+ },
+ {
+  "k": [
+   "continue",
+   "proposal",
+   "replies"
+  ],
+  "a": "Server-side compaction"
+ },
+ {
+  "k": [
+   "classifiers",
+   "summarizes",
+   "decline"
+  ],
+  "a": "Check the stop_reason of each succeeded result."
+ },
+ {
+  "k": [
+   "insurance",
+   "customer",
+   "server"
+  ],
+  "a": "In an image block, as base64"
+ },
+ {
+  "k": [
+   "employees",
+   "employee",
+   "benefits"
+  ],
+  "a": "The system prompt, the guide, and the policy"
+ },
+ {
+  "k": [
+   "matching",
+   "cooking",
+   "content"
+  ],
+  "a": "An answer with a citation for each recipe Claude used"
+ },
+ {
+  "k": [
+   "overnight",
+   "response",
+   "suggests"
+  ],
+  "a": "Nowhere, until your code carries out the command"
+ },
+ {
+  "k": [
+   "inspection",
+   "apartments",
+   "document"
+  ],
+  "a": "In the inspection report, on pages 4 to 6"
+ },
+ {
+  "k": [
+   "restaurant",
+   "uploaded",
+   "failing"
+  ],
+  "a": "Upload the new menu, switch to its file ID, then delete the old file."
+ },
+ {
+  "k": [
+   "automatic",
+   "practice",
+   "creation"
+  ],
+  "a": "Text at the start of the request changes on every turn."
+ }
+]

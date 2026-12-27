@@ -1,0 +1,82 @@
+[
+ {
+  "k": [
+   "permission",
+   "default",
+   "actions"
+  ],
+  "a": "Sending a Slack message it drafted"
+ },
+ {
+  "k": [
+   "template",
+   "through",
+   "partway"
+  ],
+  "a": "Tell Claude now and direct it to the right template"
+ },
+ {
+  "k": [
+   "recommended",
+   "something",
+   "produced"
+  ],
+  "a": "Review it yourself — Claude accelerates the work, but you own the judgment"
+ },
+ {
+  "k": [
+   "relationship",
+   "describes",
+   "statement"
+  ],
+  "a": "A plugin bundles skills together so they can be installed in one package"
+ },
+ {
+  "k": [
+   "instructions",
+   "difference",
+   "project"
+  ],
+  "a": "Global instructions apply to every Cowork session; project instructions apply only inside that project"
+ },
+ {
+  "k": [
+   "connectors",
+   "scheduled",
+   "computer"
+  ],
+  "a": "Nothing more — the task runs remotely at its set time"
+ },
+ {
+  "k": [
+   "connect",
+   "folder",
+   "with"
+  ],
+  "a": "Read and write files in that folder (and it asks before deleting)"
+ },
+ {
+  "k": [
+   "chrome",
+   "does",
+   "claude"
+  ],
+  "a": "It lets Claude read and act on web pages in your browser"
+ },
+ {
+  "k": [
+   "typically",
+   "prompt",
+   "things"
+  ],
+  "a": "The deliverable you want, the inputs to use, and any nuance like audience or format"
+ },
+ {
+  "k": [
+   "tasks",
+   "these",
+   "best"
+  ],
+  "a": "Reading a folder of last month's meeting notes and saving a one-page summary back into it"
+ }
+]

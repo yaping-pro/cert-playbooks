@@ -16,7 +16,7 @@
 
 第三类代价最高：它在下载之前看起来和真证书完全一样。本仓库里每一条「排除」结论都附了实测的 HTTP 状态码或 DOM 片段，而不是主观判断。
 
-当前进度：**已收取 59 张证书**，9 个平台凭证据排除，3 门待定。
+当前进度：**已收取 73 张证书**，9 个平台凭证据排除，3 门待定。
 
 ## 仓库结构
 
@@ -50,6 +50,8 @@ flowchart LR
 | 美国 HHS / OHRP | PDF | 完课 | — | [链接](playbooks/oxford-family.md) |
 | IBM Cognitive Class | PNG（元素级裁剪） | 完课 | — | [链接](playbooks/ibm-cognitive-class.md) |
 | 华为 HarmonyOS | PDF，分级 | 分数段 | — | [链接](playbooks/huawei-harmonyos.md) |
+| gacco × 日本东北大学 | PDF，公开 S3 链接 | ≥ 60 %，平时测验 + 最终课题 | — | [链接](playbooks/gacco.md) |
+| Microsoft Applied Skills（AI） | 数字凭证（LinkedIn） | 实验台考核：Beginner 30 分钟 / Intermediate 45 分钟，72 小时后可重考 | — | [链接](playbooks/microsoft-applied-skills.md) |
 | OpenAI Academy | **无** | 课程 + ≥ 80 % | — | [链接](playbooks/openai-academy.md) |
 | 9 个已排除平台 | **无** | — | — | [链接](playbooks/rejected-platforms.md) |
 

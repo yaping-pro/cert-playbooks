@@ -1,0 +1,12 @@
+[
+  {"k":["citation for a paper you cannot find"],"a":"Check it yourself, or use a tool that shows sources."},
+  {"k":["instantly agrees with you"],"a":"It tends to agree under pushback because it's trained to be helpful."},
+  {"k":["Yesterday you taught Claude your team's writing style"],"a":"It starts fresh, with nothing from yesterday."},
+  {"k":["shorten an email"],"a":"Say what the email needs to achieve, then retry."},
+  {"k":["generative AI writes an answer"],"a":"Predicting what text comes next, one fragment at a time"},
+  {"k":["40-page report"],"a":"Put that part near the top, or work through it in sections."},
+  {"k":["Where does hallucination tend to concentrate"],"a":"In specific details like names, dates, citations, and URLs"},
+  {"k":["happened last week"],"a":"It may not know: its training has a cutoff."},
+  {"k":["confident, polished tone"],"a":"Not much: it can sound just as sure when it's wrong."},
+  {"k":["knowledge cutoff"],"a":"The model's training data has a fixed end date — it knows nothing after that unless it connects to another source"}
+]

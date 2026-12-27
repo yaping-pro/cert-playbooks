@@ -1,0 +1,106 @@
+[
+ {
+  "k": [
+   "docstring",
+   "ratings",
+   "rating"
+  ],
+  "a": "Runs your code with a rating of 9"
+ },
+ {
+  "k": [
+   "reservation",
+   "simulated",
+   "customers"
+  ],
+  "a": "You choose the inputs, and the API call is real."
+ },
+ {
+  "k": [
+   "valueerror",
+   "applies",
+   "another"
+  ],
+  "a": "A failed result, with your error message"
+ },
+ {
+  "k": [
+   "specification",
+   "parentheses",
+   "resource"
+  ],
+  "a": "A custom address that you pick, such as schedule://team"
+ },
+ {
+  "k": [
+   "conversation",
+   "reports",
+   "expense"
+  ],
+  "a": "A tool that lists the names and IDs of your reports"
+ },
+ {
+  "k": [
+   "streamable",
+   "transport",
+   "coworkers"
+  ],
+  "a": "Set host to 0.0.0.0, and list sales.example.com in allowed_hosts."
+ },
+ {
+  "k": [
+   "repository",
+   "teammates",
+   "choosing"
+  ],
+  "a": "Add the MCP server again at project scope, then commit the .mcp.json file."
+ },
+ {
+  "k": [
+   "suggestion",
+   "deliveries",
+   "available"
+  ],
+  "a": "As a tool, because Claude can call a tool each time it needs the list"
+ },
+ {
+  "k": [
+   "instructions",
+   "retyping",
+   "release"
+  ],
+  "a": "As a message from you"
+ },
+ {
+  "k": [
+   "calculates",
+   "kilogram",
+   "shipping"
+  ],
+  "a": "In a description added to the input's type hint"
+ },
+ {
+  "k": [
+   "progress",
+   "regular",
+   "timeout"
+  ],
+  "a": "Each update resets Claude Code's timer."
+ },
+ {
+  "k": [
+   "connecting",
+   "inventory",
+   "products"
+  ],
+  "a": "A remote MCP server that's reachable over the public internet"
+ },
+ {
+  "k": [
+   "protects",
+   "repair",
+   "search"
+  ],
+  "a": "An API key that your MCP server checks"
+ }
+]

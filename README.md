@@ -19,7 +19,7 @@ platform at a time, which courses actually issue a **downloadable, publicly veri
 The last category is the expensive one: it looks identical to a credential until you try to download it.
 Every rejection in this repo is backed by a captured HTTP status or DOM fragment, not by opinion.
 
-Current state: **59 certificates collected**, 9 platforms rejected with evidence, 3 still pending.
+Current state: **73 certificates collected**, 9 platforms rejected with evidence, 3 still pending.
 
 ## What is inside
 
@@ -53,6 +53,8 @@ flowchart LR
 | HHS / OHRP | PDF | completion | — | [link](playbooks/oxford-family.md) |
 | IBM Cognitive Class | PNG (element crop) | completion | — | [link](playbooks/ibm-cognitive-class.md) |
 | Huawei HarmonyOS | PDF, tiered | score bands | — | [link](playbooks/huawei-harmonyos.md) |
+| gacco × Tohoku University | PDF, public S3 link | ≥ 60 %, quizzes + final | — | [link](playbooks/gacco.md) |
+| Microsoft Applied Skills (AI) | digital credential (LinkedIn) | lab assessment: Beginner 30 min / Intermediate 45 min, retake after 72 h | — | [link](playbooks/microsoft-applied-skills.md) |
 | OpenAI Academy | **none** | course + ≥ 80 % | — | [link](playbooks/openai-academy.md) |
 | 9 rejected platforms | **none** | — | — | [link](playbooks/rejected-platforms.md) |
 
