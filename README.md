@@ -53,6 +53,8 @@ flowchart LR
 | HHS / OHRP | PDF | completion | — | [link](playbooks/oxford-family.md) |
 | IBM Cognitive Class | PNG (element crop) | completion | — | [link](playbooks/ibm-cognitive-class.md) |
 | Huawei HarmonyOS | PDF, tiered | score bands | — | [link](playbooks/huawei-harmonyos.md) |
+| Berkeley Agentic AI MOOC | certificate by email, tiered | all lecture quizzes (completion) + public learning post | — | [link](playbooks/berkeley-agentic-ai.md) |
+| Stanford Code in Place | certificate on completion | 6 weeks + **mandatory section attendance** (not automatable) | — | [link](playbooks/code-in-place.md) |
 | gacco × Tohoku University | PDF, public S3 link | ≥ 60 %, quizzes + final | — | [link](playbooks/gacco.md) |
 | Microsoft Applied Skills (AI) | digital credential (LinkedIn) | lab assessment: Beginner 30 min / Intermediate 45 min, retake after 72 h | — | [link](playbooks/microsoft-applied-skills.md) |
 | OpenAI Academy | **none** | course + ≥ 80 % | — | [link](playbooks/openai-academy.md) |

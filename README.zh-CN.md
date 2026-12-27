@@ -50,6 +50,8 @@ flowchart LR
 | 美国 HHS / OHRP | PDF | 完课 | — | [链接](playbooks/oxford-family.md) |
 | IBM Cognitive Class | PNG（元素级裁剪） | 完课 | — | [链接](playbooks/ibm-cognitive-class.md) |
 | 华为 HarmonyOS | PDF，分级 | 分数段 | — | [链接](playbooks/huawei-harmonyos.md) |
+| 伯克利 Agentic AI MOOC | 邮件发 PDF，分级 | 全讲测验（按完成度）+ 公开发学习分享 | — | [链接](playbooks/berkeley-agentic-ai.md) |
+| 斯坦福 Code in Place | 完课证书 | 6 周 + **小班出勤必修**（不可自动化） | — | [链接](playbooks/code-in-place.md) |
 | gacco × 日本东北大学 | PDF，公开 S3 链接 | ≥ 60 %，平时测验 + 最终课题 | — | [链接](playbooks/gacco.md) |
 | Microsoft Applied Skills（AI） | 数字凭证（LinkedIn） | 实验台考核：Beginner 30 分钟 / Intermediate 45 分钟，72 小时后可重考 | — | [链接](playbooks/microsoft-applied-skills.md) |
 | OpenAI Academy | **无** | 课程 + ≥ 80 % | — | [链接](playbooks/openai-academy.md) |
