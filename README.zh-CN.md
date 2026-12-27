@@ -53,7 +53,9 @@ flowchart LR
 | 伯克利 Agentic AI MOOC | 邮件发 PDF，分级 | 全讲测验（按完成度）+ 公开发学习分享 | — | [链接](playbooks/berkeley-agentic-ai.md) |
 | 斯坦福 Code in Place | 完课证书 | 6 周 + **小班出勤必修**（不可自动化） | — | [链接](playbooks/code-in-place.md) |
 | gacco × 日本东北大学 | PDF，公开 S3 链接 | ≥ 60 %，平时测验 + 最终课题 | — | [链接](playbooks/gacco.md) |
+| K-MOOC × 庆熙大学 | 结业证，公开证书查询 | ≥ 60%，每周测验 + 期中 + 期末 | — | [链接](playbooks/kmooc.md) |
 | Microsoft Applied Skills（AI） | 数字凭证（LinkedIn） | 实验台考核：Beginner 30 分钟 / Intermediate 45 分钟，72 小时后可重考 | — | [链接](playbooks/microsoft-applied-skills.md) |
+| CAAC UOM | 电子合格证明，有效期 2 年 | 45 分钟视频 + 在线考试 ≥ 80 分 + 人脸识别 | 同日最多 2 次 | [链接](playbooks/caac-uom.md) |
 | OpenAI Academy | **无** | 课程 + ≥ 80 % | — | [链接](playbooks/openai-academy.md) |
 | 9 个已排除平台 | **无** | — | — | [链接](playbooks/rejected-platforms.md) |
 

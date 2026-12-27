@@ -56,7 +56,9 @@ flowchart LR
 | Berkeley Agentic AI MOOC | certificate by email, tiered | all lecture quizzes (completion) + public learning post | — | [link](playbooks/berkeley-agentic-ai.md) |
 | Stanford Code in Place | certificate on completion | 6 weeks + **mandatory section attendance** (not automatable) | — | [link](playbooks/code-in-place.md) |
 | gacco × Tohoku University | PDF, public S3 link | ≥ 60 %, quizzes + final | — | [link](playbooks/gacco.md) |
+| K-MOOC × Kyung Hee University | certificate, public lookup | ≥ 60 %, weekly quizzes + midterm + final | — | [link](playbooks/kmooc.md) |
 | Microsoft Applied Skills (AI) | digital credential (LinkedIn) | lab assessment: Beginner 30 min / Intermediate 45 min, retake after 72 h | — | [link](playbooks/microsoft-applied-skills.md) |
+| CAAC UOM | e-certificate, 2-year validity | 45 min video + online exam ≥ 80 % + face recognition | max 2/day | [link](playbooks/caac-uom.md) |
 | OpenAI Academy | **none** | course + ≥ 80 % | — | [link](playbooks/openai-academy.md) |
 | 9 rejected platforms | **none** | — | — | [link](playbooks/rejected-platforms.md) |
 
