@@ -2,11 +2,13 @@
 // 用法： ego-browser nodejs < scripts/claude/badge.mjs
 // 前置： config.json 的 slug + outDir/outNum/outName（或 work/num.txt + work/nm.txt）
 const fs = await import("node:fs");
+const path = await import("node:path");
 
-const REPO = "."; // 改成你的仓库绝对路径
+const REPO = process.cwd(); // 在仓库根目录运行
 const CFG = JSON.parse(fs.readFileSync(REPO + "/config.json", "utf8"));
-const WORK = CFG.workDir || REPO + "/work";
-const OUT = CFG.outDir;
+const WORK = path.resolve(REPO, CFG.workDir || "work");
+const OUT = path.resolve(REPO, CFG.outDir || "certificates");
+fs.mkdirSync(OUT, { recursive: true });
 const SLUG = CFG.slug;
 const NUM = CFG.outNum || fs.readFileSync(WORK + "/num.txt", "utf8").trim();
 const NAME = CFG.outName || fs.readFileSync(WORK + "/nm.txt", "utf8").trim();

@@ -25,7 +25,7 @@
 | WorldQuant Labs | 仅记录，不获取 | 用户 2026-12-28 决策 |
 | WorldQuant 硕士 | 暂缓 | 需本科学位、英语成绩、成绩单 |
 | Microsoft Applied Skills | 放弃 | 成本过高，用户决策 |
-| CAAC UOM | 已完成 | 2026-12-28 取得合格证（编号 REDACTED） |
+| CAAC UOM | 已完成 | 2026-12-28 取得合格证（个人凭证信息不记录） |
 
 ## 三、下一步
 

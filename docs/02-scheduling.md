@@ -29,7 +29,7 @@ plist 关键片段：
   <dict><key>Hour</key><integer>16</integer><key>Minute</key><integer>5</integer></dict>
   <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>5</integer></dict>
 </array>
-<key>StandardOutPath</key><string>$HOME/.local/state/cert_night/earn.out</string>
+<key>StandardOutPath</key><string>/Users/you/.local/state/cert_night/earn.out</string>
 ```
 
 ## 判据

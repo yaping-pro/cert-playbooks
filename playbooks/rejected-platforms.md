@@ -6,7 +6,7 @@
 | :--- | :--- | :--- |
 | **OpenLearn**（英国公开大学） | `badged courses` 有 CPD 徽章 | AI 类课**只发 Statement of Participation**，无 CPD 徽章；带徽章的多为教育/商业/心理 |
 | **WIPO Academy** | 联合国知识产权 | 控制台 `No courses`、`You no have certificates yet.`；DL 系列需**审批 + 导师班**，非自助 |
-| **WHO Academy** | 免费结业证 | 账号绑 `the test account`，**验证码邮件根本不到**（收件箱/垃圾/存档全空）；且维护窗口频繁 |
+| **WHO Academy** | 免费结业证 | 测试账号绑定 Outlook 邮箱，**验证码邮件根本不到**（收件箱/垃圾/存档全空）；且维护窗口频繁 |
 | **NVIDIA DLI** | 官方培训 | 免费课程**不发证**；发证课需付费席位 |
 | **Kaggle Learn** | Google 血统微证书 | 进度**记在 Learn 后台**，API 推送的 kernel 版本不计分；只有 UI 内 Save Version 才记，且 `kernels.get` 常被风控拒 |
 | **DisasterReady** | 人道救援通识 | 单门 online class 只发「course completion」，**无考试、无行业互认**（含金量极低，已拿 1 张即停） |

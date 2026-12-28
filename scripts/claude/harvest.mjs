@@ -2,10 +2,11 @@
 // 用法： ego-browser nodejs < scripts/claude/harvest.mjs
 // 前置： 同目录 config.json（见 config.example.json），slug = 课程 slug
 const fs = await import("node:fs");
+const path = await import("node:path");
 
-const REPO = "."; // 改成你的仓库绝对路径
+const REPO = process.cwd(); // 在仓库根目录运行
 const CFG = JSON.parse(fs.readFileSync(REPO + "/config.json", "utf8"));
-const WORK = CFG.workDir || REPO + "/work";
+const WORK = path.resolve(REPO, CFG.workDir || "work");
 fs.mkdirSync(WORK, { recursive: true });
 
 const SLUG = CFG.slug;

@@ -2,10 +2,12 @@
 // 用法： ego-browser nodejs < scripts/claude/solve.mjs
 // 前置： work/map_<slug>.json = [{ "k":["关键词"], "a":"正确选项原文" }, ...]
 const fs = await import("node:fs");
+const path = await import("node:path");
 
-const REPO = "."; // 改成你的仓库绝对路径
+const REPO = process.cwd(); // 在仓库根目录运行
 const CFG = JSON.parse(fs.readFileSync(REPO + "/config.json", "utf8"));
-const WORK = CFG.workDir || REPO + "/work";
+const WORK = path.resolve(REPO, CFG.workDir || "work");
+fs.mkdirSync(WORK, { recursive: true });
 const SLUG = CFG.slug;
 const MAP = JSON.parse(fs.readFileSync(`${WORK}/map_${SLUG}.json`, "utf8"));
 
