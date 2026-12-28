@@ -30,6 +30,8 @@ Current state: **73 certificates collected**, 9 platforms rejected with evidence
 | `scripts/` | Runnable automation: harvest → solve → badge → archive |
 | `docs/` | The reasoning: judging criteria, browser API surface, scheduling model |
 
+> In-flight / pending projects (CS50W, Cybersecurity, etc.) are tracked in [playbooks/pending.md](playbooks/pending.md).
+
 ```mermaid
 flowchart LR
   A[harvest<br/>walk lessons, dump stems + options] --> B[answer bank<br/>stem keywords → option text]

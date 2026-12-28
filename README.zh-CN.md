@@ -27,6 +27,8 @@
 | `scripts/` | 可运行自动化：采题 → 作答 → 取徽章 → 归档 |
 | `docs/` | 背后的推理：判据、浏览器 API 边界、调度模型 |
 
+> 在途 / 待定项目（CS50W、Cybersecurity 等）见 [playbooks/pending.md](playbooks/pending.md)。
+
 ```mermaid
 flowchart LR
   A[采题 harvest<br/>走完课时，导出题干+选项] --> B[答案库<br/>题干关键词 → 选项原文]
